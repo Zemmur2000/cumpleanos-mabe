@@ -46,6 +46,7 @@ section p{margin:0 0 1rem;max-width:62ch}
 .tracks .go button{font:inherit;font-weight:600;font-size:.88rem;color:#2a1d00;background:var(--sun);border:0;cursor:pointer;padding:.45rem .9rem;border-radius:999px;transition:transform .15s}
 .tracks .go button:hover{transform:translateY(-2px)}
 .tracks .go button:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
+.tracks .yt{flex:1 1 100%;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin-top:.3rem;background:#000}
 .tracks audio{flex:1 1 100%;width:100%;margin-top:.3rem;display:none}
 .tracks li.on audio{display:block}
 @media(max-width:560px){.tracks .go{flex-basis:100%;padding-left:2.5rem}}
@@ -116,7 +117,7 @@ section p{margin:0 0 1rem;max-width:62ch}
 .pet.walking .bob{animation:bob .23s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(-1.6px)}}
 /* en pantallas pequeñas solo queda una mascota para no tapar la carta */
-@media (max-width:600px){#petDog,#petWestie{display:none}}
+
 
 .gift-corner{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 8px);z-index:60;width:118px;display:flex;flex-direction:column;align-items:center;pointer-events:none}
 .gift-corner .bunch{width:118px;height:auto;display:block;transform-origin:50% 100%;animation:float 4.5s ease-in-out infinite alternate;pointer-events:none}
@@ -640,7 +641,7 @@ footer .yellow:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
 </script>
 <script>
 (function(){
-  function label(btn,playing){btn.textContent=playing?'⏸ Pausar':'▶ Escúchala aquí';}
+  function label(btn,playing){btn.textContent=playing?'\u23f8 Pausar':'\u25b6 Esc\u00fachala aqu\u00ed';}
   document.querySelectorAll('.tracks li').forEach(function(li){
     var btn=li.querySelector('.listen'),au=li.querySelector('audio');
     if(!btn||!au)return;
