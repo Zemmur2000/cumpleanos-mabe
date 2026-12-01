@@ -46,7 +46,6 @@ section p{margin:0 0 1rem;max-width:62ch}
 .tracks .go button{font:inherit;font-weight:600;font-size:.88rem;color:#2a1d00;background:var(--sun);border:0;cursor:pointer;padding:.45rem .9rem;border-radius:999px;transition:transform .15s}
 .tracks .go button:hover{transform:translateY(-2px)}
 .tracks .go button:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
-.tracks .yt{flex:1 1 100%;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin-top:.3rem;background:#000}
 .tracks audio{flex:1 1 100%;width:100%;margin-top:.3rem;display:none}
 .tracks li.on audio{display:block}
 @media(max-width:560px){.tracks .go{flex-basis:100%;padding-left:2.5rem}}
@@ -117,7 +116,7 @@ section p{margin:0 0 1rem;max-width:62ch}
 .pet.walking .bob{animation:bob .23s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(-1.6px)}}
 /* en pantallas pequeñas solo queda una mascota para no tapar la carta */
-
+@media (max-width:600px){#petDog,#petWestie{display:none}}
 
 .gift-corner{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 8px);z-index:60;width:118px;display:flex;flex-direction:column;align-items:center;pointer-events:none}
 .gift-corner .bunch{width:118px;height:auto;display:block;transform-origin:50% 100%;animation:float 4.5s ease-in-out infinite alternate;pointer-events:none}
@@ -335,11 +334,11 @@ footer .yellow:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
     <h2>Canciones de Morat</h2>
     <p>Cada que escucho Morat me recuerda a ti. Toca el botón de cada canción y te lleva directo a YouTube.</p>
     <ol class="tracks">
-      <li><span class="n">1</span><div class="t"><b>Besos en Guerra</b><small>Para empezar fuerte</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=vjo1pnBG0gQ" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="audio/1.mp3"></audio></li>
-      <li><span class="n">2</span><div class="t"><b>Cuando Nadie Ve</b><small>Para las noches tranquilas</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=FzfgMtiF6Xw" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="audio/2.mp3"></audio></li>
-      <li><span class="n">3</span><div class="t"><b>Mi Nuevo Vicio</b><small>Para cantar sin pena</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=UKbhDRxm3Vc" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="audio/3.mp3"></audio></li>
-      <li><span class="n">4</span><div class="t"><b>Aprender a Quererte</b><small>Para pensar en lo que cambia</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=OukQDrJ7QRQ" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="audio/4.mp3"></audio></li>
-      <li><span class="n">5</span><div class="t"><b>A Dónde Vamos</b><small>Para mirar hacia adelante</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=TYrcdhots80" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="audio/5.mp3"></audio></li>
+      <li><span class="n">1</span><div class="t"><b>Besos en Guerra</b><small>Para empezar fuerte</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=vjo1pnBG0gQ" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="/_blob/a1849d4c74f69fddd4349ca4919540e1"></audio></li>
+      <li><span class="n">2</span><div class="t"><b>Cuando Nadie Ve</b><small>Para las noches tranquilas</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=FzfgMtiF6Xw" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="/_blob/be5359fc984cc20d81b2f3ddca81649c"></audio></li>
+      <li><span class="n">3</span><div class="t"><b>Mi Nuevo Vicio</b><small>Para cantar sin pena</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=UKbhDRxm3Vc" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="/_blob/ee45da24a66634da41ecd5f1211c902d"></audio></li>
+      <li><span class="n">4</span><div class="t"><b>Aprender a Quererte</b><small>Para pensar en lo que cambia</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=OukQDrJ7QRQ" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="/_blob/96526638c2d61c4053b9b904289e76c9"></audio></li>
+      <li><span class="n">5</span><div class="t"><b>A Dónde Vamos</b><small>Para mirar hacia adelante</small></div><div class="go"><button type="button" class="listen">▶ Escúchala aquí</button><a href="https://www.youtube.com/watch?v=TYrcdhots80" target="_blank" rel="noopener">▶ YouTube</a></div><audio controls preload="none" src="/_blob/cdd87131d1169fd9c9ad30532ca1bbe2"></audio></li>
     </ol>
   </section>
 
@@ -641,7 +640,7 @@ footer .yellow:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
 </script>
 <script>
 (function(){
-  function label(btn,playing){btn.textContent=playing?'\u23f8 Pausar':'\u25b6 Esc\u00fachala aqu\u00ed';}
+  function label(btn,playing){btn.textContent=playing?'⏸ Pausar':'▶ Escúchala aquí';}
   document.querySelectorAll('.tracks li').forEach(function(li){
     var btn=li.querySelector('.listen'),au=li.querySelector('audio');
     if(!btn||!au)return;
